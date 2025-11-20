@@ -1,0 +1,12 @@
+{
+    "sandwiches": [
+        { "id": "burger", "name": "Burger", "price": 5.00, "type": "sandwich" },
+        { "id": "egg", "name": "Egg", "price": 4.50, "type": "sandwich" },
+        { "id": "bacon", "name": "Bacon", "price": 7.00, "type": "sandwich" }
+    ],
+
+    "extras": [
+        { "id": "fries", "name": "Fries", "price": 2.00, "type": "extra" },
+        { "id": "soft_drink", "name": "Soft Drink", "price": 2.50, "type": "extra" }
+    ]
+}

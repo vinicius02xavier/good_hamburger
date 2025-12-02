@@ -75,25 +75,6 @@ O objetivo é implementar um pequeno sistema de pedidos com menu, carrinho, desc
 
 * * * * *
 
-📂 **Estrutura do Projeto**
----------------------------
-lib/\
- ├── core/\
- │    └── models/\
- ├── features/\
- │    ├── menu/\
- │    ├── cart/\
- │    ├── checkout/\
- │    └── orders/\
- ├── utils/\
- ├── widgets/\
- ├── main.dart\
-assets/\
- ├── menu.json\
- └── images/
-
-* * * * *
-
 🧪 **Testes**
 -------------
 
